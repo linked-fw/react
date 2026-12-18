@@ -71,7 +71,7 @@
     "@_linked/cli": "^2.0.0",
     "@_linked/core": "^3.0.0",
     "@_linked/xsd": "^2.0.0",
-    "@changesets/changelog-github": "^1.0.0",
+    "@changesets/changelog-github": "^2.0.0",
     "@changesets/cli": "^3.0.0",
     "@jest/globals": "^30.0.0",
     "@testing-library/dom": "^10.4.2",
